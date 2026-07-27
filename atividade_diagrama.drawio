@@ -1,0 +1,363 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="P5qdFxRDpj6yU1COHOoM">
+    <mxGraphModel dx="8604" dy="5779" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="XXy5vdys5dXbGwmopI-h-1" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="petshop" vertex="1">
+          <mxGeometry height="330" width="410" x="209" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-4" parent="XXy5vdys5dXbGwmopI-h-1" style="ellipse;whiteSpace=wrap;html=1;" value="agendar horario" vertex="1">
+          <mxGeometry height="80" width="120" x="11" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-5" parent="XXy5vdys5dXbGwmopI-h-1" style="ellipse;whiteSpace=wrap;html=1;" value="verificação de vacinas" vertex="1">
+          <mxGeometry height="80" width="120" x="71" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-6" parent="XXy5vdys5dXbGwmopI-h-1" style="ellipse;whiteSpace=wrap;html=1;" value="lançar taxa adicional" vertex="1">
+          <mxGeometry height="80" width="120" x="251" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-26" edge="1" parent="XXy5vdys5dXbGwmopI-h-1" source="XXy5vdys5dXbGwmopI-h-4" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="XXy5vdys5dXbGwmopI-h-5" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="31" y="180" as="sourcePoint" />
+            <mxPoint x="131" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-27" connectable="0" parent="XXy5vdys5dXbGwmopI-h-26" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="&amp;lt;extend&amp;gt;" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-29" edge="1" parent="XXy5vdys5dXbGwmopI-h-1" source="XXy5vdys5dXbGwmopI-h-6" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="XXy5vdys5dXbGwmopI-h-4" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="311.5" y="180" as="sourcePoint" />
+            <mxPoint x="329.5" y="252" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-30" connectable="0" parent="XXy5vdys5dXbGwmopI-h-29" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="&amp;lt;include&amp;gt;" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-28" edge="1" parent="1" source="XXy5vdys5dXbGwmopI-h-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;" target="XXy5vdys5dXbGwmopI-h-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="cliente" vertex="1">
+          <mxGeometry height="60" width="30" x="90" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-31" edge="1" parent="1" source="XXy5vdys5dXbGwmopI-h-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="XXy5vdys5dXbGwmopI-h-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="funcionario" vertex="1">
+          <mxGeometry height="60" width="30" x="710" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-10" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="portal de matriculas" vertex="1">
+          <mxGeometry height="370" width="400" x="220" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-13" parent="XXy5vdys5dXbGwmopI-h-10" style="ellipse;whiteSpace=wrap;html=1;" value="realizar matricula" vertex="1">
+          <mxGeometry height="80" width="120" x="20" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-14" parent="XXy5vdys5dXbGwmopI-h-10" style="ellipse;whiteSpace=wrap;html=1;" value="validação de documentos" vertex="1">
+          <mxGeometry height="80" width="120" x="120" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-15" parent="XXy5vdys5dXbGwmopI-h-10" style="ellipse;whiteSpace=wrap;html=1;" value="coletar assinatura do responsavel" vertex="1">
+          <mxGeometry height="80" width="120" x="230" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-20" edge="1" parent="XXy5vdys5dXbGwmopI-h-10" source="XXy5vdys5dXbGwmopI-h-13" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="XXy5vdys5dXbGwmopI-h-14" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="150" y="100" as="sourcePoint" />
+            <mxPoint x="250" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-21" connectable="0" parent="XXy5vdys5dXbGwmopI-h-20" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="&amp;lt;include&amp;gt;" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-22" edge="1" parent="XXy5vdys5dXbGwmopI-h-10" source="XXy5vdys5dXbGwmopI-h-15" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="XXy5vdys5dXbGwmopI-h-14" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="250" y="160" as="sourcePoint" />
+            <mxPoint x="310" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-23" connectable="0" parent="XXy5vdys5dXbGwmopI-h-22" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="&amp;lt;include&amp;gt;" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-32" edge="1" parent="1" source="XXy5vdys5dXbGwmopI-h-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="XXy5vdys5dXbGwmopI-h-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-11" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="&lt;div&gt;estudante&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="90" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-35" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="biblioteca" vertex="1">
+          <mxGeometry height="410" width="420" x="210" y="1220" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-42" parent="XXy5vdys5dXbGwmopI-h-35" style="ellipse;whiteSpace=wrap;html=1;" value="verificar livros" vertex="1">
+          <mxGeometry height="80" width="120" x="40" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-45" parent="XXy5vdys5dXbGwmopI-h-35" style="ellipse;whiteSpace=wrap;html=1;" value="cadastrar livros" vertex="1">
+          <mxGeometry height="80" width="120" x="260" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-47" parent="XXy5vdys5dXbGwmopI-h-35" style="ellipse;whiteSpace=wrap;html=1;" value="reservar livros" vertex="1">
+          <mxGeometry height="80" width="120" x="70" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-48" edge="1" parent="XXy5vdys5dXbGwmopI-h-35" source="XXy5vdys5dXbGwmopI-h-42" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="XXy5vdys5dXbGwmopI-h-47" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-50" y="260" as="sourcePoint" />
+            <mxPoint x="50" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-49" connectable="0" parent="XXy5vdys5dXbGwmopI-h-48" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="&amp;lt;extend&amp;gt;" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-52" edge="1" parent="XXy5vdys5dXbGwmopI-h-35" source="XXy5vdys5dXbGwmopI-h-45" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="XXy5vdys5dXbGwmopI-h-42" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="250" y="220" as="sourcePoint" />
+            <mxPoint x="350" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-53" connectable="0" parent="XXy5vdys5dXbGwmopI-h-52" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="&amp;lt;include&amp;gt;" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-43" edge="1" parent="1" source="XXy5vdys5dXbGwmopI-h-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="XXy5vdys5dXbGwmopI-h-42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-38" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="leitor" vertex="1">
+          <mxGeometry height="60" width="30" x="100" y="1300" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-40" edge="1" parent="1" source="XXy5vdys5dXbGwmopI-h-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="XXy5vdys5dXbGwmopI-h-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-39" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;direction=east;" value="responsavel" vertex="1">
+          <mxGeometry height="60" width="30" x="690" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-46" edge="1" parent="1" source="XXy5vdys5dXbGwmopI-h-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="XXy5vdys5dXbGwmopI-h-45">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="1360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-41" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="bibliotecario&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="710" y="1310" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-61" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="petshop" vertex="1">
+          <mxGeometry height="980" width="700" x="-750" y="-400" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-62" parent="XXy5vdys5dXbGwmopI-h-61" style="whiteSpace=wrap;html=1;" value="&lt;h3 style=&quot;box-sizing: border-box; margin: 0px; margin-block: 0px 0.25rem; font-size: 1.125rem; line-height: 1.75rem; color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Helvetica, &amp;quot;Apple Color Emoji&amp;quot;, Arial, &amp;quot;sans-serif&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Requisitos Funcionais (RF)&lt;/h3&gt;&lt;ul style=&quot;box-sizing: border-box; margin: 0px; padding-inline-start: 1.625rem; color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Helvetica, &amp;quot;Apple Color Emoji&amp;quot;, Arial, &amp;quot;sans-serif&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;li style=&quot;box-sizing: border-box;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RF01:&lt;/span&gt; Permitir agendar horário.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RF02:&lt;/span&gt; Exibir horários disponíveis.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RF03:&lt;/span&gt; Verificar vacinação do pet.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RF04:&lt;/span&gt; Permitir ao funcionário lançar taxa adicional.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RF05:&lt;/span&gt; Calcular o valor final do atendimento.&lt;/li&gt;&lt;/ul&gt;&lt;h3 style=&quot;box-sizing: border-box; margin: 0px; margin-block: 1rem 0.25rem; font-size: 1.125rem; line-height: 1.75rem; color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Helvetica, &amp;quot;Apple Color Emoji&amp;quot;, Arial, &amp;quot;sans-serif&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Requisitos Não Funcionais (RNF)&lt;/h3&gt;&lt;ul style=&quot;box-sizing: border-box; margin: 0px; padding-inline-start: 1.625rem; color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Helvetica, &amp;quot;Apple Color Emoji&amp;quot;, Arial, &amp;quot;sans-serif&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;li style=&quot;box-sizing: border-box;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RNF01:&lt;/span&gt; Resposta em até 3 segundos.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RNF02:&lt;/span&gt; Apenas funcionários autenticados podem lançar taxas.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RNF03:&lt;/span&gt; Disponibilidade durante o horário de funcionamento.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RNF04:&lt;/span&gt; Interface simples e intuitiva.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RNF05:&lt;/span&gt; Armazenar os dados com segurança.&lt;/li&gt;&lt;/ul&gt;&lt;h3 style=&quot;box-sizing: border-box; margin: 0px; margin-block: 1rem 0.25rem; font-size: 1.125rem; line-height: 1.75rem; color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Helvetica, &amp;quot;Apple Color Emoji&amp;quot;, Arial, &amp;quot;sans-serif&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Regras de Negócio (RN)&lt;/h3&gt;&lt;ul style=&quot;box-sizing: border-box; margin: 0px; padding-inline-start: 1.625rem; margin-block-end: 0.25rem; color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Helvetica, &amp;quot;Apple Color Emoji&amp;quot;, Arial, &amp;quot;sans-serif&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;li style=&quot;box-sizing: border-box;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RN01:&lt;/span&gt; Um horário só pode ter um agendamento.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RN02:&lt;/span&gt; O pet não pode ter dois atendimentos no mesmo horário.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RN03:&lt;/span&gt; Vacinação deve ser verificada quando exigida.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RN04:&lt;/span&gt; Apenas funcionários podem lançar taxas adicionais.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RN05:&lt;/span&gt; A taxa adicional é somada ao valor do serviço.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RN06:&lt;/span&gt; O agendamento depende da disponibilidade do horário.&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="880" width="620" x="30" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-67" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="portal de matriculas" vertex="1">
+          <mxGeometry height="980" width="700" x="-1570" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-68" parent="XXy5vdys5dXbGwmopI-h-67" style="whiteSpace=wrap;html=1;" value="&lt;h3 style=&quot;box-sizing: border-box; margin: 0px; margin-block: 0px 0.25rem; font-size: 1.125rem; line-height: 1.75rem; color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Helvetica, &amp;quot;Apple Color Emoji&amp;quot;, Arial, &amp;quot;sans-serif&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Requisitos Funcionais (RF)&lt;/h3&gt;&lt;h3 style=&quot;box-sizing: border-box; margin: 0px; margin-block: 0px 0.25rem; font-size: 1.125rem; line-height: 1.75rem; color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Helvetica, &amp;quot;Apple Color Emoji&amp;quot;, Arial, &amp;quot;sans-serif&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;ul style=&quot;box-sizing: border-box; margin: 0px; padding-inline-start: 1.625rem; font-size: 16px; font-weight: 400;&quot;&gt;&lt;li style=&quot;box-sizing: border-box;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RF01:&lt;/span&gt; Permitir ao estudante realizar matrícula.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RF02:&lt;/span&gt; Validar os documentos da matrícula.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RF03:&lt;/span&gt; Coletar a assinatura do responsável.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RF04:&lt;/span&gt; Confirmar a matrícula após a validação.&lt;/li&gt;&lt;/ul&gt;&lt;/h3&gt;&lt;h3 style=&quot;box-sizing: border-box; margin: 0px; margin-block: 1rem 0.25rem; font-size: 1.125rem; line-height: 1.75rem; color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Helvetica, &amp;quot;Apple Color Emoji&amp;quot;, Arial, &amp;quot;sans-serif&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Requisitos Não Funcionais (RNF)&lt;/h3&gt;&lt;h3 style=&quot;box-sizing: border-box; margin: 0px; margin-block: 0px 0.25rem; font-size: 1.125rem; line-height: 1.75rem; color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Helvetica, &amp;quot;Apple Color Emoji&amp;quot;, Arial, &amp;quot;sans-serif&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;ul style=&quot;box-sizing: border-box; margin: 0px; padding-inline-start: 1.625rem; font-size: 16px; font-weight: 400;&quot;&gt;&lt;li style=&quot;box-sizing: border-box;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RNF01:&lt;/span&gt; Resposta em até 3 segundos.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RNF02:&lt;/span&gt; Acesso seguro com autenticação.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RNF03:&lt;/span&gt; Disponibilidade durante o período de matrícula.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RNF04:&lt;/span&gt; Interface simples e intuitiva.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RNF05:&lt;/span&gt; Armazenar os dados de forma segura.&lt;/li&gt;&lt;/ul&gt;&lt;/h3&gt;&lt;h3 style=&quot;box-sizing: border-box; margin: 0px; margin-block: 1rem 0.25rem; font-size: 1.125rem; line-height: 1.75rem; color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Helvetica, &amp;quot;Apple Color Emoji&amp;quot;, Arial, &amp;quot;sans-serif&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Regras de Negócio (RN)&lt;/h3&gt;&lt;h3 style=&quot;box-sizing: border-box; margin: 0px; margin-block: 0px 0.25rem; font-size: 1.125rem; line-height: 1.75rem; color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Helvetica, &amp;quot;Apple Color Emoji&amp;quot;, Arial, &amp;quot;sans-serif&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;ul style=&quot;box-sizing: border-box; margin: 0px; padding-inline-start: 1.625rem; margin-block-end: 0.25rem; font-size: 16px; font-weight: 400;&quot;&gt;&lt;li style=&quot;box-sizing: border-box;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RN01:&lt;/span&gt; A matrícula depende da validação dos documentos.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RN02:&lt;/span&gt; A assinatura do responsável é obrigatória quando exigida.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RN03:&lt;/span&gt; A matrícula só é confirmada após todas as validações.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RN04:&lt;/span&gt; Não é permitido realizar matrícula com documentação incompleta.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RN05:&lt;/span&gt; Cada estudante pode possuir apenas uma matrícula ativa.&lt;/li&gt;&lt;/ul&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="880" width="620" x="30" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-69" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="biblioteca" vertex="1">
+          <mxGeometry height="980" width="700" x="-740" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-70" parent="XXy5vdys5dXbGwmopI-h-69" style="whiteSpace=wrap;html=1;" value="&lt;h3 style=&quot;box-sizing: border-box; margin: 0px; margin-block: 0px 0.25rem; font-size: 1.125rem; line-height: 1.75rem; color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Helvetica, &amp;quot;Apple Color Emoji&amp;quot;, Arial, &amp;quot;sans-serif&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Requisitos Funcionais (RF)&lt;/h3&gt;&lt;h3 style=&quot;box-sizing: border-box; margin: 0px; margin-block: 0px 0.25rem; font-size: 1.125rem; line-height: 1.75rem; color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Helvetica, &amp;quot;Apple Color Emoji&amp;quot;, Arial, &amp;quot;sans-serif&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;ul style=&quot;box-sizing: border-box; margin: 0px; padding-inline-start: 1.625rem; font-size: 16px; font-weight: 400;&quot;&gt;&lt;li style=&quot;box-sizing: border-box;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RF01:&lt;/span&gt; Permitir ao leitor verificar livros.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RF02:&lt;/span&gt; Permitir reservar livros.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RF03:&lt;/span&gt; Permitir ao bibliotecário cadastrar livros.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RF04:&lt;/span&gt; Atualizar a disponibilidade dos livros.&lt;/li&gt;&lt;/ul&gt;&lt;/h3&gt;&lt;h3 style=&quot;box-sizing: border-box; margin: 0px; margin-block: 1rem 0.25rem; font-size: 1.125rem; line-height: 1.75rem; color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Helvetica, &amp;quot;Apple Color Emoji&amp;quot;, Arial, &amp;quot;sans-serif&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Requisitos Não Funcionais (RNF)&lt;/h3&gt;&lt;h3 style=&quot;box-sizing: border-box; margin: 0px; margin-block: 0px 0.25rem; font-size: 1.125rem; line-height: 1.75rem; color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Helvetica, &amp;quot;Apple Color Emoji&amp;quot;, Arial, &amp;quot;sans-serif&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;ul style=&quot;box-sizing: border-box; margin: 0px; padding-inline-start: 1.625rem; font-size: 16px; font-weight: 400;&quot;&gt;&lt;li style=&quot;box-sizing: border-box;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RNF01:&lt;/span&gt; Resposta em até 3 segundos.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RNF02:&lt;/span&gt; Acesso seguro para o bibliotecário.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RNF03:&lt;/span&gt; Disponibilidade durante o horário de funcionamento.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RNF04:&lt;/span&gt; Interface simples e intuitiva.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RNF05:&lt;/span&gt; Armazenar os dados com segurança.&lt;/li&gt;&lt;/ul&gt;&lt;/h3&gt;&lt;h3 style=&quot;box-sizing: border-box; margin: 0px; margin-block: 1rem 0.25rem; font-size: 1.125rem; line-height: 1.75rem; color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Helvetica, &amp;quot;Apple Color Emoji&amp;quot;, Arial, &amp;quot;sans-serif&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Regras de Negócio (RN)&lt;/h3&gt;&lt;h3 style=&quot;box-sizing: border-box; margin: 0px; margin-block: 0px 0.25rem; font-size: 1.125rem; line-height: 1.75rem; color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Helvetica, &amp;quot;Apple Color Emoji&amp;quot;, Arial, &amp;quot;sans-serif&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;ul style=&quot;box-sizing: border-box; margin: 0px; padding-inline-start: 1.625rem; margin-block-end: 0.25rem; font-size: 16px; font-weight: 400;&quot;&gt;&lt;li style=&quot;box-sizing: border-box;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RN01:&lt;/span&gt; Apenas o bibliotecário pode cadastrar livros.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RN02:&lt;/span&gt; Um livro só pode ser reservado se estiver disponível.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RN03:&lt;/span&gt; O leitor pode reservar apenas livros cadastrados.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RN04:&lt;/span&gt; A reserva altera o status do livro para indisponível.&lt;/li&gt;&lt;li style=&quot;box-sizing: border-box; margin-block-start: 0.75rem;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; font-weight: 600; margin-block: 0px;&quot;&gt;RN05:&lt;/span&gt; Não é permitido cadastrar livros com informações incompletas.&lt;/li&gt;&lt;/ul&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="880" width="620" x="30" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-72" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="lachonete" vertex="1">
+          <mxGeometry height="690" width="630" x="150" y="1710" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-73" parent="XXy5vdys5dXbGwmopI-h-72" style="ellipse;whiteSpace=wrap;html=1;" value="fazer pedido presencial" vertex="1">
+          <mxGeometry height="80" width="120" x="40" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-74" parent="XXy5vdys5dXbGwmopI-h-72" style="ellipse;whiteSpace=wrap;html=1;" value="Registrar Número do Celular" vertex="1">
+          <mxGeometry height="80" width="120" x="260" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-75" parent="XXy5vdys5dXbGwmopI-h-72" style="ellipse;whiteSpace=wrap;html=1;" value="Fazer Pedido Delivery" vertex="1">
+          <mxGeometry height="80" width="120" x="70" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-119" parent="XXy5vdys5dXbGwmopI-h-72" style="ellipse;whiteSpace=wrap;html=1;" value="Enviar Pedido para Produção" vertex="1">
+          <mxGeometry height="80" width="120" x="264" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-120" parent="XXy5vdys5dXbGwmopI-h-72" style="ellipse;whiteSpace=wrap;html=1;" value="Preparar Pedido" vertex="1">
+          <mxGeometry height="80" width="120" x="260" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-121" parent="XXy5vdys5dXbGwmopI-h-72" style="ellipse;whiteSpace=wrap;html=1;" value="Respeitar Fila de Produção" vertex="1">
+          <mxGeometry height="80" width="120" x="264" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-122" parent="XXy5vdys5dXbGwmopI-h-72" style="ellipse;whiteSpace=wrap;html=1;" value="Entregar Pedido em Casa em até 30min" vertex="1">
+          <mxGeometry height="80" width="120" x="40" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-124" parent="XXy5vdys5dXbGwmopI-h-72" style="ellipse;whiteSpace=wrap;html=1;" value="Concluir Produção" vertex="1">
+          <mxGeometry height="80" width="120" x="460" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-125" edge="1" parent="XXy5vdys5dXbGwmopI-h-72" source="XXy5vdys5dXbGwmopI-h-73" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="G3_dUBrFWoUxQo9Ym2zb-119" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="430" y="680" as="sourcePoint" />
+            <mxPoint x="330" y="670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-126" connectable="0" parent="G3_dUBrFWoUxQo9Ym2zb-125" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="&amp;lt;include&amp;gt;" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-127" edge="1" parent="XXy5vdys5dXbGwmopI-h-72" source="XXy5vdys5dXbGwmopI-h-73" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="XXy5vdys5dXbGwmopI-h-74" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="240" y="220" as="sourcePoint" />
+            <mxPoint x="344" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-128" connectable="0" parent="G3_dUBrFWoUxQo9Ym2zb-127" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="&amp;lt;include&amp;gt;" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-129" edge="1" parent="XXy5vdys5dXbGwmopI-h-72" source="XXy5vdys5dXbGwmopI-h-75" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="G3_dUBrFWoUxQo9Ym2zb-119" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="160" as="sourcePoint" />
+            <mxPoint x="280" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-130" connectable="0" parent="G3_dUBrFWoUxQo9Ym2zb-129" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="&amp;lt;include&amp;gt;" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-132" edge="1" parent="XXy5vdys5dXbGwmopI-h-72" source="G3_dUBrFWoUxQo9Ym2zb-120" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="G3_dUBrFWoUxQo9Ym2zb-121" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="240" y="250" as="sourcePoint" />
+            <mxPoint x="314" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-133" connectable="0" parent="G3_dUBrFWoUxQo9Ym2zb-132" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="&amp;lt;include&amp;gt;" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-134" edge="1" parent="XXy5vdys5dXbGwmopI-h-72" source="G3_dUBrFWoUxQo9Ym2zb-122" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="XXy5vdys5dXbGwmopI-h-75" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="280" y="680" as="sourcePoint" />
+            <mxPoint x="310" y="730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-135" connectable="0" parent="G3_dUBrFWoUxQo9Ym2zb-134" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="&amp;lt;extend&amp;gt;" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-123" parent="XXy5vdys5dXbGwmopI-h-72" style="ellipse;whiteSpace=wrap;html=1;" value="Notificar Cliente via Celular" vertex="1">
+          <mxGeometry height="80" width="120" x="270" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-136" edge="1" parent="XXy5vdys5dXbGwmopI-h-72" source="G3_dUBrFWoUxQo9Ym2zb-123" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=1;exitY=0;exitDx=0;exitDy=0;" target="G3_dUBrFWoUxQo9Ym2zb-124" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="420" y="640" as="sourcePoint" />
+            <mxPoint x="350" y="740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-137" connectable="0" parent="G3_dUBrFWoUxQo9Ym2zb-136" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="&amp;lt;extend&amp;gt;" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-138" edge="1" parent="XXy5vdys5dXbGwmopI-h-72" source="G3_dUBrFWoUxQo9Ym2zb-119" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="G3_dUBrFWoUxQo9Ym2zb-120" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="220" y="210" as="sourcePoint" />
+            <mxPoint x="324" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-139" connectable="0" parent="G3_dUBrFWoUxQo9Ym2zb-138" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="&amp;lt;include&amp;gt;" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-164" edge="1" parent="XXy5vdys5dXbGwmopI-h-72" source="G3_dUBrFWoUxQo9Ym2zb-121" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="G3_dUBrFWoUxQo9Ym2zb-124" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="420" y="496.55999999999995" as="sourcePoint" />
+            <mxPoint x="344" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-165" connectable="0" parent="G3_dUBrFWoUxQo9Ym2zb-164" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="&amp;lt;include&amp;gt;" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-80" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="aplicativo de carona" vertex="1">
+          <mxGeometry height="610" width="480" x="174" y="2440" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-81" parent="XXy5vdys5dXbGwmopI-h-80" style="ellipse;whiteSpace=wrap;html=1;" value="RF01: Solicitar Carona" vertex="1">
+          <mxGeometry height="80" width="120" x="40" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-82" parent="XXy5vdys5dXbGwmopI-h-80" style="ellipse;whiteSpace=wrap;html=1;" value="RF03: Calcular Valor&lt;br&gt;e Tempo Estimado" vertex="1">
+          <mxGeometry height="80" width="120" x="260" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-83" parent="XXy5vdys5dXbGwmopI-h-80" style="ellipse;whiteSpace=wrap;html=1;" value="RN03: Cobrar Taxa&lt;br&gt;de Cancelamento" vertex="1">
+          <mxGeometry height="80" width="120" x="70" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-84" edge="1" parent="XXy5vdys5dXbGwmopI-h-80" source="XXy5vdys5dXbGwmopI-h-81" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="XXy5vdys5dXbGwmopI-h-83" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-50" y="260" as="sourcePoint" />
+            <mxPoint x="50" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-85" connectable="0" parent="XXy5vdys5dXbGwmopI-h-84" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="&amp;lt;extend&amp;gt;" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-86" edge="1" parent="XXy5vdys5dXbGwmopI-h-80" source="XXy5vdys5dXbGwmopI-h-82" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="XXy5vdys5dXbGwmopI-h-81" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="250" y="220" as="sourcePoint" />
+            <mxPoint x="350" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-87" connectable="0" parent="XXy5vdys5dXbGwmopI-h-86" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="&amp;lt;include&amp;gt;" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-98" parent="XXy5vdys5dXbGwmopI-h-80" style="ellipse;whiteSpace=wrap;html=1;" value="RF04: Processar&lt;br&gt;Pagamento" vertex="1">
+          <mxGeometry height="80" width="120" x="180" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-99" parent="XXy5vdys5dXbGwmopI-h-80" style="ellipse;whiteSpace=wrap;html=1;" value="RN02: Aplicar&lt;br&gt;Preço Dinâmico" vertex="1">
+          <mxGeometry height="80" width="120" x="286" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-100" parent="XXy5vdys5dXbGwmopI-h-80" style="ellipse;whiteSpace=wrap;html=1;" value="RF02: Atribuir&lt;br&gt;Motorista Próximo" vertex="1">
+          <mxGeometry height="80" width="120" x="180" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-101" parent="XXy5vdys5dXbGwmopI-h-80" style="ellipse;whiteSpace=wrap;html=1;" value="RF05: Avaliar&lt;br&gt;Usuário/Viagem" vertex="1">
+          <mxGeometry height="80" width="120" x="180" y="483" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-102" edge="1" parent="XXy5vdys5dXbGwmopI-h-80" source="G3_dUBrFWoUxQo9Ym2zb-99" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="XXy5vdys5dXbGwmopI-h-82" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="346" y="140" as="sourcePoint" />
+            <mxPoint x="246" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-103" connectable="0" parent="G3_dUBrFWoUxQo9Ym2zb-102" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="&amp;lt;include&amp;gt;" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d0oxHd9-3yFAJdJfUZ5S-1" edge="1" parent="1" source="XXy5vdys5dXbGwmopI-h-88" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="XXy5vdys5dXbGwmopI-h-81">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-108" edge="1" parent="1" source="XXy5vdys5dXbGwmopI-h-88" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="G3_dUBrFWoUxQo9Ym2zb-101">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-88" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="passageiro" vertex="1">
+          <mxGeometry height="60" width="30" x="110" y="2710" as="geometry" />
+        </mxCell>
+        <mxCell id="d0oxHd9-3yFAJdJfUZ5S-2" edge="1" parent="1" source="XXy5vdys5dXbGwmopI-h-89" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="XXy5vdys5dXbGwmopI-h-82">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-110" edge="1" parent="1" source="XXy5vdys5dXbGwmopI-h-89" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="G3_dUBrFWoUxQo9Ym2zb-100">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-89" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="motorista&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="710" y="2580" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-92" edge="1" parent="1" source="XXy5vdys5dXbGwmopI-h-90" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="XXy5vdys5dXbGwmopI-h-73">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-131" edge="1" parent="1" source="XXy5vdys5dXbGwmopI-h-90" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="XXy5vdys5dXbGwmopI-h-75">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-90" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="cliente" vertex="1">
+          <mxGeometry height="60" width="30" x="111" y="2020" as="geometry" />
+        </mxCell>
+        <mxCell id="d0oxHd9-3yFAJdJfUZ5S-3" edge="1" parent="1" source="XXy5vdys5dXbGwmopI-h-91" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="XXy5vdys5dXbGwmopI-h-74">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XXy5vdys5dXbGwmopI-h-91" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Actor" vertex="1">
+          <mxGeometry height="60" width="30" x="790" y="1950" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-64" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="LANCHONETE" vertex="1">
+          <mxGeometry height="1110" width="1080" x="-1550" y="1900" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-70" parent="G3_dUBrFWoUxQo9Ym2zb-64" style="whiteSpace=wrap;html=1;" value="&lt;h2 data-path-to-node=&quot;2&quot;&gt;Requisitos Funcionais (RF)&lt;/h2&gt;&lt;h3 style=&quot;box-sizing: border-box; margin: 0px; margin-block: 0px 0.25rem; font-size: 1.125rem; line-height: 1.75rem; color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Helvetica, &amp;quot;Apple Color Emoji&amp;quot;, Arial, &amp;quot;sans-serif&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;ul data-path-to-node=&quot;3&quot;&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;3,0,0&quot;&gt;&lt;b data-path-to-node=&quot;3,0,0&quot; data-index-in-node=&quot;0&quot;&gt;RF01:&lt;/b&gt; Permitir ao cliente realizar um pedido.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;3,1,0&quot;&gt;&lt;b data-path-to-node=&quot;3,1,0&quot; data-index-in-node=&quot;0&quot;&gt;RF02:&lt;/b&gt; Calcular o valor total do pedido com taxas e descontos.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;3,2,0&quot;&gt;&lt;b data-path-to-node=&quot;3,2,0&quot; data-index-in-node=&quot;0&quot;&gt;RF03:&lt;/b&gt; Coletar e processar o pagamento do cliente.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;3,3,0&quot;&gt;&lt;b data-path-to-node=&quot;3,3,0&quot; data-index-in-node=&quot;0&quot;&gt;RF04:&lt;/b&gt; Enviar o pedido para a fila de produção da cozinha.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;3,4,0&quot;&gt;&lt;b data-path-to-node=&quot;3,4,0&quot; data-index-in-node=&quot;0&quot;&gt;RF05:&lt;/b&gt; Atualizar e notificar o status do pedido (ex: &lt;i data-path-to-node=&quot;3,4,0&quot; data-index-in-node=&quot;52&quot;&gt;Em preparo&lt;/i&gt;, &lt;i data-path-to-node=&quot;3,4,0&quot; data-index-in-node=&quot;64&quot;&gt;Pronto&lt;/i&gt;, &lt;i data-path-to-node=&quot;3,4,0&quot; data-index-in-node=&quot;72&quot;&gt;Saiu para entrega&lt;/i&gt;).&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/h3&gt;&lt;h2 data-path-to-node=&quot;5&quot;&gt;Requisitos Não Funcionais (RNF)&lt;/h2&gt;&lt;h3 style=&quot;box-sizing: border-box; margin: 0px; margin-block: 0px 0.25rem; font-size: 1.125rem; line-height: 1.75rem; color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Helvetica, &amp;quot;Apple Color Emoji&amp;quot;, Arial, &amp;quot;sans-serif&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;ul data-path-to-node=&quot;6&quot;&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;6,0,0&quot;&gt;&lt;b data-path-to-node=&quot;6,0,0&quot; data-index-in-node=&quot;0&quot;&gt;RNF01:&lt;/b&gt; Tempo de resposta do sistema inferior a 2 segundos nas telas de pedido.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;6,1,0&quot;&gt;&lt;b data-path-to-node=&quot;6,1,0&quot; data-index-in-node=&quot;0&quot;&gt;RNF02:&lt;/b&gt; Criptografia e conformidade de segurança no processamento dos dados de pagamento.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;6,2,0&quot;&gt;&lt;b data-path-to-node=&quot;6,2,0&quot; data-index-in-node=&quot;0&quot;&gt;RNF03:&lt;/b&gt; Disponibilidade de 99,5% do sistema durante o horário de funcionamento da lanchonete.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;6,3,0&quot;&gt;&lt;b data-path-to-node=&quot;6,3,0&quot; data-index-in-node=&quot;0&quot;&gt;RNF04:&lt;/b&gt; Interface responsiva, otimizada para dispositivos móveis e totens autoatendimento.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;6,4,0&quot;&gt;&lt;b data-path-to-node=&quot;6,4,0&quot; data-index-in-node=&quot;0&quot;&gt;RNF05:&lt;/b&gt; Sincronização em tempo real do estoque com o cardápio digital.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/h3&gt;&lt;h2 data-path-to-node=&quot;8&quot;&gt;Regras de Negócio (RN)&lt;/h2&gt;&lt;h3 style=&quot;box-sizing: border-box; margin: 0px; margin-block: 0px 0.25rem; font-size: 1.125rem; line-height: 1.75rem; color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Helvetica, &amp;quot;Apple Color Emoji&amp;quot;, Arial, &amp;quot;sans-serif&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;ul data-path-to-node=&quot;9&quot;&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;9,0,0&quot;&gt;&lt;b data-path-to-node=&quot;9,0,0&quot; data-index-in-node=&quot;0&quot;&gt;RN01:&lt;/b&gt; O pedido só é enviado para a cozinha após a confirmação do pagamento (ou autorização do caixa).&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;9,1,0&quot;&gt;&lt;b data-path-to-node=&quot;9,1,0&quot; data-index-in-node=&quot;0&quot;&gt;RN02:&lt;/b&gt; Itens fora de estoque devem ser desabilitados automaticamente do cardápio de vendas.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;9,2,0&quot;&gt;&lt;b data-path-to-node=&quot;9,2,0&quot; data-index-in-node=&quot;0&quot;&gt;RN03:&lt;/b&gt; O valor do frete de entrega é calculado com base na distância até o endereço do cliente.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;9,3,0&quot;&gt;&lt;b data-path-to-node=&quot;9,3,0&quot; data-index-in-node=&quot;0&quot;&gt;RN04:&lt;/b&gt; Descontos de cupons não são cumulativos com outras promoções ativas.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;9,4,0&quot;&gt;&lt;b data-path-to-node=&quot;9,4,0&quot; data-index-in-node=&quot;0&quot;&gt;RN05:&lt;/b&gt; Cancelamentos de pedidos só são permitidos antes do início do preparo na cozinha.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="1030" width="1030" x="30" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-76" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="aplicativo de carona" vertex="1">
+          <mxGeometry height="1270" width="940" x="-940" y="3120" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-71" parent="G3_dUBrFWoUxQo9Ym2zb-76" style="whiteSpace=wrap;html=1;" value="&lt;h3 style=&quot;box-sizing: border-box; margin: 0px; margin-block: 0px 0.25rem; font-size: 1.125rem; line-height: 1.75rem; color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Helvetica, &amp;quot;Apple Color Emoji&amp;quot;, Arial, &amp;quot;sans-serif&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;p data-path-to-node=&quot;0&quot;&gt;Aqui está a estrutura organizada do mesmo jeito, agora adaptada para um &lt;b data-path-to-node=&quot;0&quot; data-index-in-node=&quot;72&quot;&gt;aplicativo de carona&lt;/b&gt;:&lt;/p&gt;&lt;/h3&gt;&lt;h2 data-path-to-node=&quot;2&quot;&gt;Requisitos Funcionais (RF)&lt;/h2&gt;&lt;h3 style=&quot;box-sizing: border-box; margin: 0px; margin-block: 0px 0.25rem; font-size: 1.125rem; line-height: 1.75rem; color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Helvetica, &amp;quot;Apple Color Emoji&amp;quot;, Arial, &amp;quot;sans-serif&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;ul data-path-to-node=&quot;3&quot;&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;3,0,0&quot;&gt;&lt;b data-path-to-node=&quot;3,0,0&quot; data-index-in-node=&quot;0&quot;&gt;RF01:&lt;/b&gt; Permitir ao passageiro solicitar uma carona informando origem e destino.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;3,1,0&quot;&gt;&lt;b data-path-to-node=&quot;3,1,0&quot; data-index-in-node=&quot;0&quot;&gt;RF02:&lt;/b&gt; Localizar e atribuir motoristas próximos disponíveis para a viagem.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;3,2,0&quot;&gt;&lt;b data-path-to-node=&quot;3,2,0&quot; data-index-in-node=&quot;0&quot;&gt;RF03:&lt;/b&gt; Calcular o valor estimado da corrida e o tempo de chegada.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;3,3,0&quot;&gt;&lt;b data-path-to-node=&quot;3,3,0&quot; data-index-in-node=&quot;0&quot;&gt;RF04:&lt;/b&gt; Processar o pagamento ao final da viagem (cartão, pix ou dinheiro).&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;3,4,0&quot;&gt;&lt;b data-path-to-node=&quot;3,4,0&quot; data-index-in-node=&quot;0&quot;&gt;RF05:&lt;/b&gt; Permitir que passageiro e motorista se avaliem mutuamente após o término da carona.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/h3&gt;&lt;h2 data-path-to-node=&quot;5&quot;&gt;Requisitos Não Funcionais (RNF)&lt;/h2&gt;&lt;h3 style=&quot;box-sizing: border-box; margin: 0px; margin-block: 0px 0.25rem; font-size: 1.125rem; line-height: 1.75rem; color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Helvetica, &amp;quot;Apple Color Emoji&amp;quot;, Arial, &amp;quot;sans-serif&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;ul data-path-to-node=&quot;6&quot;&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;6,0,0&quot;&gt;&lt;b data-path-to-node=&quot;6,0,0&quot; data-index-in-node=&quot;0&quot;&gt;RNF01:&lt;/b&gt; Atualização da localização do veículo no mapa em tempo real com latência máxima de 2 segundos.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;6,1,0&quot;&gt;&lt;b data-path-to-node=&quot;6,1,0&quot; data-index-in-node=&quot;0&quot;&gt;RNF02:&lt;/b&gt; Criptografia de ponta a ponta na transmissão dos dados de localização e de pagamento.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;6,2,0&quot;&gt;&lt;b data-path-to-node=&quot;6,2,0&quot; data-index-in-node=&quot;0&quot;&gt;RNF03:&lt;/b&gt; Alta disponibilidade (99,9%) para suportar requisições simultâneas em horários de pico.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;6,3,0&quot;&gt;&lt;b data-path-to-node=&quot;6,3,0&quot; data-index-in-node=&quot;0&quot;&gt;RNF04:&lt;/b&gt; Interface intuitiva e acessível com suporte a comandos de voz e leitor de tela.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;6,4,0&quot;&gt;&lt;b data-path-to-node=&quot;6,4,0&quot; data-index-in-node=&quot;0&quot;&gt;RNF05:&lt;/b&gt; Anonimização dos números de telefone de motoristas e passageiros nas chamadas e mensagens pelo app.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/h3&gt;&lt;h2 data-path-to-node=&quot;8&quot;&gt;Regras de Negócio (RN)&lt;/h2&gt;&lt;h3 style=&quot;box-sizing: border-box; margin: 0px; margin-block: 0px 0.25rem; font-size: 1.125rem; line-height: 1.75rem; color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Helvetica, &amp;quot;Apple Color Emoji&amp;quot;, Arial, &amp;quot;sans-serif&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;ul data-path-to-node=&quot;9&quot;&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;9,0,0&quot;&gt;&lt;b data-path-to-node=&quot;9,0,0&quot; data-index-in-node=&quot;0&quot;&gt;RN01:&lt;/b&gt; A carona só é confirmada se houver motorista ativo dentro do raio máximo de busca.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;9,1,0&quot;&gt;&lt;b data-path-to-node=&quot;9,1,0&quot; data-index-in-node=&quot;0&quot;&gt;RN02:&lt;/b&gt; O valor da corrida é ajustado por preço dinâmico em regiões ou horários de alta demanda.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;9,2,0&quot;&gt;&lt;b data-path-to-node=&quot;9,2,0&quot; data-index-in-node=&quot;0&quot;&gt;RN03:&lt;/b&gt; O cancelamento sem taxa só é permitido até 2 minutos após a aceitação do motorista.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;9,3,0&quot;&gt;&lt;b data-path-to-node=&quot;9,3,0&quot; data-index-in-node=&quot;0&quot;&gt;RN04:&lt;/b&gt; O motorista só pode aceitar uma nova carona se não estiver com uma viagem em andamento (exceto em modalidade de carona compartilhada).&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p data-path-to-node=&quot;9,4,0&quot;&gt;&lt;b data-path-to-node=&quot;9,4,0&quot; data-index-in-node=&quot;0&quot;&gt;RN05:&lt;/b&gt; Usuários (passageiros ou motoristas) com nota média inferior a 4,0 no sistema são suspensos temporariamente para análise.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="1160" width="870" x="50" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-107" edge="1" parent="1" source="G3_dUBrFWoUxQo9Ym2zb-97" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="G3_dUBrFWoUxQo9Ym2zb-98">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-109" edge="1" parent="1" source="G3_dUBrFWoUxQo9Ym2zb-97" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="G3_dUBrFWoUxQo9Ym2zb-101">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G3_dUBrFWoUxQo9Ym2zb-97" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Sistema de&#xa;Pagamento" vertex="1">
+          <mxGeometry height="80" width="40" x="715" y="2740" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
